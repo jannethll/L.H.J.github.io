@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janneth Llicahua — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">JLH<span class="logo-dot">.</span></div>
+    <div class="nav-links">
+      <a href="#about"><i class="fa-solid fa-user"></i> Sobre mí</a>
+      <a href="#skills"><i class="fa-solid fa-code"></i> Skills</a>
+      <a href="#experience"><i class="fa-solid fa-briefcase"></i> Experiencia</a>
+      <a href="#education"><i class="fa-solid fa-graduation-cap"></i> Educación</a>
+      <a href="#contact"><i class="fa-solid fa-envelope"></i> Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mob-link"><i class="fa-solid fa-user"></i> Sobre mí</a>
+    <a href="#skills" class="mob-link"><i class="fa-solid fa-code"></i> Skills</a>
+    <a href="#experience" class="mob-link"><i class="fa-solid fa-briefcase"></i> Experiencia</a>
+    <a href="#education" class="mob-link"><i class="fa-solid fa-graduation-cap"></i> Educación</a>
+    <a href="#contact" class="mob-link"><i class="fa-solid fa-envelope"></i> Contacto</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="glow glow-1"></div><div class="glow glow-2"></div><div class="glow glow-3"></div>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <span class="hero-tag"><span class="tag-dot"></span>Ing. Informática y Sistemas · UNAMBA · Abancay, Perú</span>
+        <h1 class="hero-name">
+          <span class="name-line">Janneth</span>
+          <span class="name-line accent">Llicahua</span>
+        </h1>
+        <p class="hero-role">Desarrolladora de Software <span class="role-sep">·</span> Full Stack</p>
+        <p class="hero-bio">Experiencia en desarrollo de software centrado en la creación de aplicaciones de alta calidad. Dominio de Java, Python y JavaScript. Soluciones mediante metodologías ágiles con capacidad analítica y creatividad en la resolución de problemas.</p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Lenguajes</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">2+</span><span class="stat-l">Experiencias</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">∞</span><span class="stat-l">Motivación</span></div>
+        </div>
+        <div class="hero-ctas">
+          <a href="#experience" class="btn-primary"><i class="fa-solid fa-rocket"></i> Ver Experiencia</a>
+          <a href="#contact" class="btn-outline"><i class="fa-solid fa-paper-plane"></i> Contactar</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="profile-card">
+          <div class="card-glow"></div>
+          <div class="profile-photo-wrap">
+            <div class="photo-ring"></div>
+            <div class="photo-ring ring-2"></div>
+            <img src="img/foto.jpg" alt="Janneth Llicahua" class="profile-photo"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-fallback"><i class="fa-solid fa-user-astronaut"></i></div>
+          </div>
+          <div class="profile-name-block">
+            <div class="profile-fullname">Janneth Llicahua Huanaco</div>
+            <div class="profile-title"><i class="fa-solid fa-location-dot"></i> Desarrolladora · Abancay, Perú</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-row"><span class="info-label"><i class="fa-solid fa-building-columns"></i> Universidad</span><span class="info-val">UNAMBA</span></div>
+            <div class="info-row"><span class="info-label"><i class="fa-solid fa-microchip"></i> Carrera</span><span class="info-val">Ing. Informática</span></div>
+            <div class="info-row"><span class="info-label"><i class="fa-solid fa-calendar"></i> Egreso</span><span class="info-val">2026</span></div>
+            <div class="info-row"><span class="info-label"><i class="fa-solid fa-circle-check"></i> Estado</span><span class="info-val status-active">Disponible <span class="pulse-dot"></span></span></div>
+          </div>
+          <div class="socials">
+            <a href="mailto:yanethllicahua75474090@gmail.com" class="social-pill" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+51928596506" class="social-pill" title="Teléfono"><i class="fa-solid fa-phone"></i></a>
+            <a href="#" class="social-pill" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-pill" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-pill" title="GitLab"><i class="fa-brands fa-gitlab"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span>scroll</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">// 00</span>
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Soy Janneth Llicahua Huanaco, estudiante de Ingeniería Informática y Sistemas en la Universidad Nacional Micaela Bastidas de Apurímac (UNAMBA), con egreso en 2026. Nací el 31 de agosto de 2004 y soy de Abancay, Perú.</p>
+          <br>
+          <p>Me apasiona el desarrollo de software y la resolución de problemas complejos. Tengo dominio en Java, Python y JavaScript, y me comprometo con la calidad en cada proyecto.</p>
+          <br>
+          <p>Busco integrarme a un equipo innovador donde pueda seguir creciendo profesionalmente y aportar soluciones tecnológicas de alto impacto.</p>
+        </div>
+        <div class="about-data reveal">
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-id-card"></i> Nombre</span><span class="data-val">Janneth Llicahua Huanaco</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-cake-candles"></i> Nacimiento</span><span class="data-val">31 / 08 / 2004</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-flag"></i> Nacionalidad</span><span class="data-val">Peruana 🇵🇪</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-heart"></i> Estado civil</span><span class="data-val">Soltera</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-map-pin"></i> Ubicación</span><span class="data-val">Abancay, Apurímac</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-phone"></i> Teléfono</span><span class="data-val">+51 928 596 506</span></div>
+          <div class="data-item"><span class="data-label"><i class="fa-solid fa-envelope"></i> Correo</span><span class="data-val">yanethllicahua<br>75474090@gmail.com</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">// 01</span>
+        <h2 class="section-title">Habilidades</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-two-col">
+        <div>
+          <p class="skills-subtitle reveal"><i class="fa-solid fa-terminal"></i> &nbsp;Lenguajes & Técnicas</p>
+          <div class="skills-grid">
+            <div class="skill-card reveal" data-delay="0"><div class="skill-icon"><i class="fa-brands fa-java"></i></div><div class="skill-top"><span class="skill-name">Java</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div><span class="skill-cat">Backend / POO</span></div>
+            <div class="skill-card reveal" data-delay="100"><div class="skill-icon"><i class="fa-brands fa-python"></i></div><div class="skill-top"><span class="skill-name">Python</span><span class="skill-pct">78%</span></div><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div><span class="skill-cat">Backend / Scripts</span></div>
+            <div class="skill-card reveal" data-delay="200"><div class="skill-icon"><i class="fa-brands fa-js"></i></div><div class="skill-top"><span class="skill-name">JavaScript</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div><span class="skill-cat">Frontend / Backend</span></div>
+            <div class="skill-card reveal" data-delay="300"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><div class="skill-top"><span class="skill-name">SQL / Bases de Datos</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-cat">Data Management</span></div>
+            <div class="skill-card reveal" data-delay="400"><div class="skill-icon"><i class="fa-brands fa-html5"></i></div><div class="skill-top"><span class="skill-name">HTML / CSS</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div><span class="skill-cat">Web Fundamentals</span></div>
+            <div class="skill-card reveal" data-delay="500"><div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div><div class="skill-top"><span class="skill-name">Git / GitHub</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div><span class="skill-cat">Control de Versiones</span></div>
+          </div>
+        </div>
+        <div>
+          <p class="skills-subtitle reveal"><i class="fa-solid fa-star"></i> &nbsp;Aptitudes profesionales</p>
+          <div class="aptitudes-list reveal">
+            <div class="apt-item"><i class="fa-solid fa-lightbulb apt-icon"></i><span>Creatividad e innovación</span></div>
+            <div class="apt-item"><i class="fa-solid fa-people-group apt-icon"></i><span>Trabajo en equipo</span></div>
+            <div class="apt-item"><i class="fa-solid fa-puzzle-piece apt-icon"></i><span>Resolución de problemas</span></div>
+            <div class="apt-item"><i class="fa-solid fa-brain apt-icon"></i><span>Capacidad analítica</span></div>
+            <div class="apt-item"><i class="fa-solid fa-arrows-spin apt-icon"></i><span>Metodologías ágiles</span></div>
+            <div class="apt-item"><i class="fa-solid fa-comments apt-icon"></i><span>Comunicación efectiva</span></div>
+            <div class="apt-item"><i class="fa-solid fa-bolt apt-icon"></i><span>Aprendizaje rápido</span></div>
+            <div class="apt-item"><i class="fa-solid fa-bullseye apt-icon"></i><span>Orientada a objetivos</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">// 02</span>
+        <h2 class="section-title">Experiencia</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fa-solid fa-code"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> Sep 2025 — Feb 2026 · <span class="badge-active"><i class="fa-solid fa-circle-check"></i> Reciente</span></div>
+            <div class="timeline-title">Desarrolladora de Software</div>
+            <div class="timeline-company"><i class="fa-solid fa-building"></i> CODIDEEP — Abancay, Perú</div>
+            <ul class="timeline-list">
+              <li>Desarrollo de software garantizando calidad y funcionalidad óptima en aplicaciones.</li>
+              <li>Ejecución de pruebas unitarias en módulos de proyectos para verificar funcionamiento.</li>
+              <li>Revisión de blogs y artículos asegurando coherencia en el contenido publicado.</li>
+              <li>Resolución de problemas en todas las fases del proyecto manteniendo la eficacia.</li>
+              <li>Participación activa en actividades de desarrollo y comunicación interna.</li>
+            </ul>
+            <div class="timeline-tags"><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Testing</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot dot-open"><i class="fa-solid fa-gavel"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> Mar 2025 — Abr 2025 · <span class="badge-vol"><i class="fa-solid fa-hands-helping"></i> Voluntariado</span></div>
+            <div class="timeline-title">Voluntaria de Soporte Técnico</div>
+            <div class="timeline-company"><i class="fa-solid fa-landmark"></i> Corte Superior de Justicia de Apurímac — Abancay</div>
+            <ul class="timeline-list">
+              <li>Ejecución de tareas alineadas con los objetivos y valores organizacionales.</li>
+              <li>Implementación de cambios técnicos en laptops y computadoras.</li>
+              <li>Control de documentos dentro del sistema de la corte.</li>
+              <li>Reemplazo de discos duros para mejorar el rendimiento técnico.</li>
+            </ul>
+            <div class="timeline-tags"><span class="tag">Soporte TI</span><span class="tag">Hardware</span><span class="tag">Gestión documental</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">// 03</span>
+        <h2 class="section-title">Educación</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-level">Pregrado · En curso</div>
+          <div class="edu-degree">Ingeniería Informática y Sistemas</div>
+          <div class="edu-inst">Universidad Nacional Micaela Bastidas de Apurímac (UNAMBA)</div>
+          <div class="edu-year"><i class="fa-regular fa-calendar"></i> 2021 — 2026 · Abancay, Perú</div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <div class="edu-level">Voluntariado · Certificado</div>
+          <div class="edu-degree">Soporte Técnico Institucional</div>
+          <div class="edu-inst">Corte Superior de Justicia de Apurímac</div>
+          <div class="edu-year"><i class="fa-regular fa-calendar"></i> Mar — Abr 2025 · Abancay</div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="edu-level">Experiencia laboral</div>
+          <div class="edu-degree">Desarrollo de Software</div>
+          <div class="edu-inst">CODIDEEP</div>
+          <div class="edu-year"><i class="fa-regular fa-calendar"></i> Sep 2025 — Feb 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section id="languages">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="section-num">// 04</span>
+        <h2 class="section-title">Idiomas</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="lang-grid">
+        <div class="lang-card reveal"><div class="lang-flag">🇵🇪</div><div class="lang-name">Español</div><div class="lang-level">Nativo</div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div></div>
+        <div class="lang-card reveal"><div class="lang-flag">🇺🇸</div><div class="lang-name">Inglés</div><div class="lang-level">A2 — Básico</div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div></div>
+        <div class="lang-card reveal"><div class="lang-flag">🏔️</div><div class="lang-name">Quechua</div><div class="lang-level">A2 — Básico</div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="contact-inner reveal">
+        <div class="contact-left">
+          <span class="section-num">// 05</span>
+          <div class="contact-title">Hablemos<span class="accent">.</span></div>
+          <p class="contact-sub">¿Tienes un proyecto o una oportunidad? Estoy disponible y con muchas ganas de colaborar.</p>
+        </div>
+        <div class="contact-right">
+          <div class="contact-links">
+            <a href="mailto:yanethllicahua75474090@gmail.com" class="contact-link"><span class="cl-icon"><i class="fa-solid fa-envelope"></i></span><span>yanethllicahua75474090@gmail.com</span><span class="cl-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <a href="tel:+51928596506" class="contact-link"><span class="cl-icon"><i class="fa-solid fa-phone"></i></span><span>+51 928 596 506</span><span class="cl-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <a href="#" class="contact-link"><span class="cl-icon"><i class="fa-brands fa-github"></i></span><span>GitHub</span><span class="cl-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <a href="#" class="contact-link"><span class="cl-icon"><i class="fa-brands fa-linkedin-in"></i></span><span>LinkedIn</span><span class="cl-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="contact-location"><span class="cl-icon"><i class="fa-solid fa-map-location-dot"></i></span><span>Av. Las Intimpas con Av. San Miguel, Abancay 03001, Apurímac, Perú</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="footer-text"><i class="fa-regular fa-copyright"></i> 2026 Janneth Llicahua Huanaco</span>
+    <span class="footer-center">JLH<span class="logo-dot">.</span></span>
+    <span class="footer-text"><i class="fa-solid fa-location-dot"></i> Abancay, Apurímac · Perú 🇵🇪</span>
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
